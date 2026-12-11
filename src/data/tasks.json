@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Kullanici Kimlik Dogrulama API Tasarimi",
+    "description": "JWT tabanli giris, kayit ve token yenileme endpoint mimarisinin olusturulmasi.",
+    "priority": "high",
+    "status": "completed",
+    "assignee": "Musa",
+    "project": "TaskFlow Core",
+    "createdAt": "2026-12-08T09:15:00.000Z",
+    "updatedAt": "2026-12-10T14:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Gorev Yonetim CRUD Endpointlerinin Kodlanmasi",
+    "description": "Gorev ekleme, listeleme, detay, guncelleme ve silme REST servislerinin Express.js ile gelistirilmesi.",
+    "priority": "high",
+    "status": "completed",
+    "assignee": "Yagmur",
+    "project": "TaskFlow Backend",
+    "createdAt": "2026-12-09T10:00:00.000Z",
+    "updatedAt": "2026-12-11T16:45:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Istek Loglama (Logger) Middleware Entegrasyonu",
+    "description": "Tum gelen HTTP isteklerinin method, URL ve zaman damgasi ile kayit altina alinmasi.",
+    "priority": "medium",
+    "status": "in-progress",
+    "assignee": "Yagmur",
+    "project": "TaskFlow Backend",
+    "createdAt": "2026-12-10T11:20:00.000Z",
+    "updatedAt": "2026-12-12T09:10:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Veri Tabani Sorgu Performans Analizi",
+    "description": "Raporlama ekranlarindaki filtreleme ve siralama sorgularinin optimize edilmesi.",
+    "priority": "medium",
+    "status": "pending",
+    "assignee": "Emre",
+    "project": "TaskFlow Analytics",
+    "createdAt": "2026-12-11T13:40:00.000Z",
+    "updatedAt": "2026-12-11T13:40:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Postman Koleksiyonu ve API Dokumantasyonu",
+    "description": "Tum CRUD uclarinin Postman uzerinde test edilmesi ve kurulum rehberinin tamamlanmasi.",
+    "priority": "low",
+    "status": "pending",
+    "assignee": "Selin",
+    "project": "TaskFlow QA",
+    "createdAt": "2026-12-12T15:00:00.000Z",
+    "updatedAt": "2026-12-12T15:00:00.000Z"
+  }
+]
