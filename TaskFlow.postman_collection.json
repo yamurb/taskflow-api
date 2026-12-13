@@ -1,0 +1,112 @@
+{
+  "info": {
+    "name": "TaskFlow - Gorev ve Proje Yonetim Sistemi API",
+    "_postman_id": "8e41c7b0-2a19-4f88-9b45-1029384756ab",
+    "description": "TaskFlow REST API temel CRUD ve raporlama test koleksiyonu.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Gorev Ekleme (POST /tasks)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Sprint Raporlama Servisinin Yazilmasi\",\n  \"description\": \"Haftalik tamamlanan ve bekleyen gorev istatistiklerini donen ucun gelistirilmesi.\",\n  \"priority\": \"high\",\n  \"status\": \"in-progress\",\n  \"assignee\": \"Yagmur\",\n  \"project\": \"TaskFlow Backend\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/tasks",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["tasks"]
+        }
+      }
+    },
+    {
+      "name": "2. Gorev Listeleme (GET /tasks)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/tasks",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["tasks"]
+        }
+      }
+    },
+    {
+      "name": "3. Gorev Detayi (GET /tasks/1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/tasks/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["tasks", "1"]
+        }
+      }
+    },
+    {
+      "name": "4. Gorev Guncelleme (PUT /tasks/6)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Sprint Raporlama Servisinin Yazilmasi (Tamamlandi)\",\n  \"status\": \"completed\",\n  \"priority\": \"high\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/tasks/6",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["tasks", "6"]
+        }
+      }
+    },
+    {
+      "name": "5. Gorev Silme (DELETE /tasks/6)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/tasks/6",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["tasks", "6"]
+        }
+      }
+    },
+    {
+      "name": "6. Sistem Ozeti Raporu (GET /reports/summary)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/reports/summary",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["reports", "summary"]
+        }
+      }
+    }
+  ]
+}
